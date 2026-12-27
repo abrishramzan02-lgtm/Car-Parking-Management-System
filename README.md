@@ -1,100 +1,125 @@
-# Car Parking Management System
+# 🚗 Car Parking Management System
 
-A Python desktop application built with Tkinter to manage car parking slots and estimate parking fees.
+A Python-based Car Parking Management System developed using Tkinter. This application helps manage parking slots, store vehicle details, and calculate parking fees according to engine capacity and parking hours.
 
-## About the Project
+## 📌 About the Project
 
-The Car Parking Management System provides a simple graphical interface for recording parked vehicles, checking slot availability, removing vehicles, and estimating parking charges. It is designed as a beginner-friendly academic project using Python.
+The Car Parking Management System is a simple GUI-based application designed to make parking management easier. It provides 8 parking slots and allows users to park vehicles, remove vehicles, check slot availability, and calculate parking fees.
 
-## Features
+## ✨ Features
 
 - Manage 8 parking slots.
 - Enter vehicle plate number and owner name.
-- Enter engine capacity (CC) and parking duration in hours.
-- Automatically estimate parking fees.
-- Show available slots in green and occupied slots in red.
-- Park a vehicle in an available slot.
-- Remove a vehicle from an occupied slot.
-- Validate input and prevent duplicate vehicle plate numbers or occupied-slot selection.
+- Enter engine capacity (CC).
+- Enter parking hours.
+- Select a parking slot.
+- Calculate estimated parking fees.
+- Prevent duplicate vehicle numbers.
+- Prevent parking in an occupied slot.
+- Remove vehicles from parking slots.
+- Display available and occupied slots using different colors.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Python | Main programming language |
-| Tkinter | Desktop graphical user interface |
-| Dictionary | Temporary storage of parked-car details |
-| Functions | Separate operations such as parking, removing, and fee calculation |
-| If-else conditions | Fee selection and input validation |
+- Python
+- Tkinter
+- Dictionaries
+- Conditional Statements
+- Functions
 
-## Parking Fee Calculation
+## 💰 Parking Fee Calculation
 
-The application uses sample rates based on engine capacity:
+The parking fee depends on the vehicle's engine capacity.
 
-| Engine Capacity | Rate per Hour |
+| Engine Capacity | Rate Per Hour |
 |---|---:|
 | Up to 660 CC | Rs. 50 |
-| 661–1000 CC | Rs. 100 |
-| 1001–1300 CC | Rs. 150 |
+| Up to 1000 CC | Rs. 100 |
+| Up to 1300 CC | Rs. 150 |
 | Above 1300 CC | Rs. 200 |
 
-**Total Fee = Rate per Hour × Parking Hours**
+**Formula:**
 
-These are sample rates used for this academic project.
+Total Parking Fee = Hourly Rate × Parking Hours
 
-## Project Structure
+## 🖥️ Application Screenshots
+
+### Screenshot 1
+![Parking Screen 1](Car%20Parking-Ss1.png)
+
+### Screenshot 2
+![Parking Screen 2](Car%20Parking-Ss2.png)
+
+### Screenshot 3
+![Parking Screen 3](Car%20Parking-%20Ss3.png)
+
+### Screenshot 4
+![Parking Screen 4](Car%20Parking-Ss4.png)
+
+### Screenshot 5
+![Parking Screen 5](Car%20Parking-Ss5.png)
+
+## 📂 Project Structure
 
 ```text
 Car-Parking-Management-System/
 │
 ├── car_parking.py
 ├── README.md
-└── screenshots/
+├── Car Parking-Ss1.png
+├── Car Parking-Ss2.png
+├── Car Parking- Ss3.png
+├── Car Parking-Ss4.png
+└── Car Parking-Ss5.png
 ```
 
-Add your own application screenshots to the `screenshots` folder after running the program.
+## ⚙️ Requirements
 
-## Requirements
+- Python 3.x
+- Tkinter
 
-- Python 3
-- Tkinter (normally included with standard Python installations on Windows)
+Tkinter is included with most standard Python installations.
 
-## How to Run
+## ▶️ How to Run
 
 1. Download or clone this repository.
-2. Open the project folder in VS Code or a terminal.
-3. Run:
+2. Open the project folder.
+3. Run the following command:
 
 ```bash
 python car_parking.py
 ```
 
-## How to Use
+## 📖 How to Use
 
-1. Enter the vehicle plate number and owner name.
-2. Enter engine capacity (CC) and parking hours.
-3. Select a parking slot from 1 to 8, or click a slot button.
-4. Click **PARK CAR** to save the vehicle in that slot.
-5. Click an occupied slot and press **REMOVE CAR** to remove the vehicle.
+1. Enter the vehicle plate number.
+2. Enter the owner's name.
+3. Enter the engine capacity.
+4. Enter the parking hours.
+5. Select an available parking slot.
+6. Click the parking button to park the vehicle.
+7. Use the remove option when the vehicle leaves.
+8. The application displays available and occupied slots.
 
-## Data Storage Note
+## 💾 Data Storage
 
-This version stores vehicle records temporarily in a Python dictionary while the application is running. The records are not saved permanently after the program is closed.
+The application uses a Python dictionary to store vehicle information while the program is running. The data is temporary and is not saved permanently after closing the application.
 
-## Future Improvements
+## 🚀 Future Improvements
 
-- Add permanent storage using a database or file.
-- Add a parking history and daily income report.
-- Add search functionality for vehicle plate numbers.
-- Add an administrator login system.
+- Add database connectivity.
+- Save parking records permanently.
+- Add daily and monthly parking reports.
+- Improve the graphical user interface.
+- Add an admin login system.
 
-## Developer
+## 👩‍💻 Developer
 
-**Abrish Ramzan**  
-Registration Number: **25108228**  
-Program: **BS Artificial Intelligence**  
-Institution: **SZABIST Islamabad**
+**Name:** Abrish Ramzan  
+**Registration Number:** 25108228  
+**Program:** BS Artificial Intelligence  
+**University:** SZABIST Islamabad
 
 ---
 
-*Car Parking Management System | Python Tkinter Academic Project*
+*This project was developed as part of academic coursework.*
